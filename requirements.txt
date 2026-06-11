@@ -1,0 +1,7 @@
+google-genai>=1.0.0
+google-adk>=0.3.0
+nemoguardrails>=0.10.0
+python-dotenv>=1.0.0
+streamlit>=1.28.0
+pandas>=2.0.0
+
